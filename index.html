@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise 🤍</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="stars"></div>
+
+    <main class="app">
+
+        <!-- ================= PAGE 1 ================= -->
+        <section class="page active" id="page1">
+            <div class="emoji">🎁</div>
+
+            <p class="eyebrow">
+                A little surprise is waiting...
+            </p>
+
+            <h1>
+                Hey,
+                <span class="accent">
+                    Rowdy
+                </span>
+                🤍
+            </h1>
+
+            <p class="sub">
+                Are u exited for what's next ,
+                Exited ଆଛିସ୍ ବୋଲେ yes କ୍ଲିକ୍ କର୍ 😊
+            </p>
+
+            <button class="btn" onclick="goTo(7)">
+                YES
+            </button>
+            <button class="btn" onclick="sayNo()">NO</button>
+
+        </section>
+<!--popup-->
+<div class="popup" id="popup">
+
+            <div class="popup-box">
+
+                <div class="popup-emoji" id="popupEmoji">
+                    🎉
+                </div>
+
+                <h3 id="popupTitle">
+                    Yay! 💗
+                </h3>
+
+                <p id="popupText">
+                    I knew you would say yes!
+                </p>
+
+                <button onclick="closePopup()">
+                    Go Back 
+                </button>
+
+            </div>
+
+        </div> 
+    </div>
+</div>
+
+        <!-- ================= PAGE 2 ================= -->
+
+        <section class="page" id="page2">
+
+            <div class="emoji">🎂</div>
+
+            <p class="eyebrow">
+                Today is your day
+            </p>
+
+            <h1>
+                Happy Birthday! 🎉
+            </h1>
+
+            <p class="sub">
+                May your smile stay brighter than
+                every candle on your cake.
+            </p>
+
+            <div class="cake">
+                🎂
+            </div>
+
+            <button class="btn"
+                    onclick="goTo(3); confetti()">
+
+                Continue
+
+            </button>
+
+        </section>
+
+
+        <!-- ================= PAGE 3 ================= -->
+
+        <section class="page" id="page3">
+
+            <p class="eyebrow">
+                A little memory
+            </p>
+
+            <h1>
+                Some moments are
+                <span class="accent">
+                    forever
+                </span>
+                ✨
+            </h1>
+
+           <div class="photo-frame">
+
+                <img
+                    src="assets/friend.jpeg"
+                    alt="Friend's photo"
+                    onerror="
+                    this.style.display='none';
+                    document.getElementById('photoPlaceholder').style.display='flex';
+                    "
+                >
+
+                <div id="photoPlaceholder"
+
+                    
+
+                    <small>
+                        Put your photo at<br>
+                        assets/friend.jpg
+                    </small>
+
+                </div>
+
+            </div>
+
+
+           <p class="sub">
+               Miss u ବୋର୍କେ
+            </p> 
+
+
+            <button class="btn"
+                    onclick="goTo(4)">
+
+                Go ahead
+
+            </button>
+
+        </section>
+
+
+        <!-- ================= PAGE 4 ================= -->
+
+        <section class="page" id="page4">
+
+            <div class="emoji">
+                💌
+            </div>
+
+            <p class="eyebrow">
+                A message from me
+            </p>
+
+            <h1>
+                For You
+            </h1>
+
+
+            <div class="letter">
+
+                <p>
+                    On your special day, I just want
+                    you to know how genuinely
+                    wonderful you are.
+                </p>
+
+                <p>
+                    May life give you beautiful
+                    reasons to smile, peaceful
+                    moments to remember, and
+                    people who always value
+                    your presence.
+                </p>
+
+               <!---<p class="quote">
+                    “Some people make life brighter
+                    simply by being in it.”
+                </p>--> 
+
+            </div>
+
+
+            <button class="btn"
+                    onclick="goTo(5); confetti()">
+
+                One More 
+
+            </button>
+
+        </section>
+
+
+        <!-- ================= PAGE 5 ================= -->
+
+        <section class="page" id="page5">
+
+            <!--<div class="emoji">
+                🌟
+            </div>-->
+
+            <p class="eyebrow">
+                
+            </p>
+
+            <h1>
+
+                Keep Smiling,
+                <span class="accent">
+                    Always
+                </span>
+
+                🤍
+
+            </h1>
+
+
+            <p class="sub">
+
+                May this new chapter bring you
+                happiness, success, beautiful
+                memories, and everything your
+                heart quietly wishes for.
+
+            </p>
+
+
+            <div class="final-cake">
+
+                🎂✨🎈
+
+            </div>
+
+
+            <h2>
+                Happy Birthday Once Again! 🥳
+            </h2>
+            <h1>ଶୁଖୁଆ ଖାଇ</h1>
+
+
+            <button class="btn"
+                    onclick="goTo(1)">
+
+                 ↻
+
+            </button>
+
+        </section>
+<!-- ================= PAGE 6 ================= -->
+<section class="page" id="page7">
+            <div class="emoji">😊</div>
+
+            <p class="eyebrow">
+                Lalchi ladki
+            </p>
+
+            <h2>
+                Yay! 💗<br>
+                मुझे पता था कि तू “Yes” पर क्लिक करेगी। लालची लड़की! 😂 
+                <span class="accent">
+                     चल, ठीक है, आ ही गई है तो अपना सरप्राइज़ देख ले
+                </span>
+                🤍
+            </h2>
+
+            <p class="sub">
+                Niche ka button click kar pagal ladki 😂
+            </p>
+
+            <button class="btn" onclick="goTo(2)">
+                Open Your Surprise
+            </button>
+
+        </section>
+        <!-- PAGE INDICATORS -->
+
+        <div class="dots">
+
+            <span class="dot active"></span>
+
+            <span class="dot"></span>
+
+            <span class="dot"></span>
+
+            <span class="dot"></span>
+
+            <span class="dot"></span>
+
+        </div>
+
+    </main>
+
+
+    <!-- CONFETTI -->
+
+    <canvas id="confetti"></canvas>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
